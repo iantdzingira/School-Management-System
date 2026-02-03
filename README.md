@@ -1,4 +1,4 @@
-# Lama Dev School Management Dashboard
+# School Management System Dashboard
 
 ## Getting Started
 
